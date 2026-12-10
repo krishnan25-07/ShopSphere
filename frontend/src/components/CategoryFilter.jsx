@@ -6,10 +6,10 @@ function CategoryFilter({selectedCategory, setSelectedCategory}) {
                  onChange={(event) => setSelectedCategory(event.target.value)}
             >
                 <option value="">All Categories</option>
-                <option value="beauty">Beauty</option>
-                <option value="furniture">Furniture</option>
+                <option value="kitchen-accessories">Kitchen-Accessories</option>
+                <option value="home-decoration">Home-Decoration</option>
                 <option value="groceries">Groceries</option>
-                <option value="electronics">Electronics</option>
+                <option value="laptops">Laptops</option>
             </select>
         </div>
     );
